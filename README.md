@@ -1,9 +1,9 @@
 # Hi, I'm Rafey 👋
 
 I build fast terminal tools for Linux and practical AI apps.
-I work at [Technology Mindz](https://technologymindz.com) in Jaipur, India, and I am a final-year student.
+I'm an AI intern at [Technology Mindz](https://technologymindz.com) in Jaipur, India, and a final-year student.
 
-[Website](https://rafeyshamim.site) · [LinkedIn](https://linkedin.com/in/rafeyshamim) · [LeetCode](https://leetcode.com/rafeyshamim) · [Email](mailto:rafeyshamim7@gmail.com)
+[Website](https://www.rafeyshamim.site) · [LinkedIn](https://linkedin.com/in/rafeyshamim) · [LeetCode](https://leetcode.com/rafeyshamim) · [Email](mailto:rafeyshamim7@gmail.com)
 
 ## Things I've built
 
@@ -24,6 +24,7 @@ Live view, your own limits, email alerts and daily reports. One small Rust progr
 | Project | What it does | Built with |
 |---|---|---|
 | [Nyra](https://github.com/rafeyshamim/Nyra) | AI receptionist that talks to callers in English, Hindi or Hinglish, then sends you a summary. Runs on your own machine. | Python, FastAPI, Ollama |
+| [Jarvis](https://github.com/rafeyshamim/Jarvis-Voice-Assistant) | AI assistant in the terminal: type or talk, with saved chats. Uses Gemini. | Python, Textual |
 | [Smart Waste Sorting](https://github.com/rafeyshamim/smart_waste_sorting) | Sorts photos of waste into six types with a trained ResNet18 model. | PyTorch, Flask |
 | [3D Medical Imaging](https://github.com/rafeyshamim/SKIT-DS-2023-2027-07) | Turns medical scans into 3D views. Final-year project; I lead a team of four. | Python, FastAPI, React |
 
